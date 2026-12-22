@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# finance-core/cli/bin/financex
+exec python3 \
+    "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/../../core/sconl_finance/__main__.py" \
+    "$@"
