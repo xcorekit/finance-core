@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sconl-financex"
+version = "0.1.0"
+description = "FinanceX — personal finance planning and optimization"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.100.0", "uvicorn[standard]>=0.20.0"]
+
+[project.scripts]
+financex = "sconl_finance.__main__:main"
